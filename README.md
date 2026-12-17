@@ -2,6 +2,7 @@
 
 O **Raposa IA** é um mascote em pixel art que mora na sua área de trabalho e conversa com você usando inteligência artificial — por texto ou por voz. Você pode escolher o personagem, dar um nome (como a **Yuki**), definir a personalidade e deixar ela ali no cantinho da tela enquanto você trabalha ou estuda.
 
+<img width="188" height="264" alt="image" src="https://github.com/user-attachments/assets/a2c01b11-24e2-487d-9df3-332e6c3e20ee" />
 
 
 ## Como instalar (Debian / Ubuntu e derivados)
