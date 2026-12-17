@@ -23,6 +23,8 @@ Assim que você abrir o Raposa IA pela primeira vez, vai passar por um setup rap
 
 ### 1. Sua API key
 
+
+
 Escolha a IA que quer usar (por exemplo, **Google Gemini**) e cole a sua API key. Se ainda não tiver uma, é só clicar em **"Não tenho uma key: criar uma"**. Marque **"Mostrar a key"** se quiser conferir o que colou.
 
 Pode ficar tranquilo quanto à privacidade: a sua chave **fica salva só no seu computador** e não é compartilhada com ninguém.
@@ -60,12 +62,15 @@ Quando o mascote aparecer na tela, vão aparecer 3 botões bem embaixo dele:
 2. **Segundo botão (ondas de voz):** pra falar por voz.
 3. **Terceiro botão (setas de expandir):** abre o **Chat Mode**.
 
+<img width="233" height="292" alt="image" src="https://github.com/user-attachments/assets/838b3d9b-215c-42d8-8844-77aaaf138f0d" />
+
 
 
 ### Chat Mode
 
 No **Chat Mode**, a conversa ganha uma tela própria, com cara de diálogo de jogo. Dá pra digitar na barra lá embaixo, usar o botão `+`, mandar áudio ou navegar pelas suas conversas antigas na barra lateral **CONVERSAS** — além de criar uma **+ Nova conversa**, abrir as **Configurações** ou clicar em **Voltar pro desktop**.
 
+<img width="1285" height="784" alt="image" src="https://github.com/user-attachments/assets/14c83962-ba0e-4c27-873a-da560e79c109" />
 
 
 ## Licença
@@ -76,5 +81,5 @@ Na prática, isso significa que você pode usar o app, olhar o código, modifica
 
 Você pode ler o texto completo da licença aqui: [GNU General Public License v2.0]
 
-<img width="233" height="292" alt="image" src="https://github.com/user-attachments/assets/4ddd772d-a445-455c-b104-bf5e252aa8fe" />
+
 
