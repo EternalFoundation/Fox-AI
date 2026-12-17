@@ -80,6 +80,20 @@ Esse projeto usa a **GNU GPL v2.0**.
 
 Na prática, isso significa que você pode usar o app, olhar o código, modificar o que quiser e compartilhar sua versão com outras pessoas — desde que continue distribuindo sob a mesma licença (GPL v2.0) e mantenha os créditos originais. O software é disponibilizado como está, sem garantias.
 
+## Como usar com FreeLLMAPI
+
+O **Raposa IA** também funciona direto com o **FreeLLMAPI**. O processo continua em 2 passos:
+
+1. Na tela **Vamos começar**, escolha **FreeLLMAPI** no seletor de IA e preencha os campos:
+   - **Endereço do FreeLLMAPI:** `SEU ENDEREÇO AQUI`
+   - **API key:** cole a sua chave (marque **Mostrar a key** se quiser conferir, ou clique em **"Não tenho uma key: criar uma"** se ainda não tiver uma)
+
+   Depois, clique em **Confirmar**.
+
+2. Com tudo validado, escolha um dos modelos de chat disponíveis e clique em **Confirmar**. Pronto, é só aproveitar o mascote!
+
+[images/setup-freellmapi.png]
+
 Você pode ler o texto completo da licença aqui: [GNU General Public License v2.0]
 
 
