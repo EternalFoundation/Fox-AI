@@ -74,4 +74,7 @@ Esse projeto usa a **GNU GPL v2.0**.
 
 Na prática, isso significa que você pode usar o app, olhar o código, modificar o que quiser e compartilhar sua versão com outras pessoas — desde que continue distribuindo sob a mesma licença (GPL v2.0) e mantenha os créditos originais. O software é disponibilizado como está, sem garantias.
 
-Você pode ler o texto completo da licença aqui: [GNU General Public License v2.0](https://www.google.com/search?q=https%3A%2F%2Fwww.gnu.org%2Flicenses%2Fold-licenses%2Fgpl-2.0.html).
+Você pode ler o texto completo da licença aqui: [GNU General Public License v2.0]
+
+<img width="233" height="292" alt="image" src="https://github.com/user-attachments/assets/4ddd772d-a445-455c-b104-bf5e252aa8fe" />
+
