@@ -1,0 +1,77 @@
+# 🦊 Raposa IA
+
+O **Raposa IA** é um mascote em pixel art que mora na sua área de trabalho e conversa com você usando inteligência artificial — por texto ou por voz. Você pode escolher o personagem, dar um nome (como a **Yuki**), definir a personalidade e deixar ela ali no cantinho da tela enquanto você trabalha ou estuda.
+
+
+
+## Como instalar (Debian / Ubuntu e derivados)
+
+Primeiro, baixe o arquivo `.deb` mais recente lá na aba de **Releases**: `https://github.com/[SEU-USUARIO]/[SEU-REPOSITORIO]/releases`
+
+Depois, é só instalar de um destes jeitos:
+
+- **Pela loja do sistema:** se você usa uma loja gráfica com suporte a `apt`, dê um duplo clique no arquivo `.deb` e clique em instalar.
+- **Pelo terminal:** abra o terminal na pasta onde o arquivo foi baixado e rode:
+
+```bash
+sudo apt install ./raposa-ia_1.5.5_all.deb
+```
+
+## Primeiros passos
+
+Assim que você abrir o Raposa IA pela primeira vez, vai passar por um setup rapidinho de dois passos.
+
+### 1. Sua API key
+
+Escolha a IA que quer usar (por exemplo, **Google Gemini**) e cole a sua API key. Se ainda não tiver uma, é só clicar em **"Não tenho uma key: criar uma"**. Marque **"Mostrar a key"** se quiser conferir o que colou.
+
+Pode ficar tranquilo quanto à privacidade: a sua chave **fica salva só no seu computador** e não é compartilhada com ninguém.
+
+Depois, clique em **Confirmar**.
+
+
+
+### 2. Escolhendo o modelo
+
+Com a chave validada, o app mostra os modelos de chat disponíveis pra ela (como o `Gemini 3.1 Flash Lite`). Escolha o que preferir e clique em **Confirmar**.
+
+
+
+## Deixando o mascote do seu jeito
+
+Pronto o setup, é só configurar o seu mascote na tela de **Configurações**. Lá dá pra:
+
+- trocar de modelo ou mexer na IA e nas API keys;
+- clicar em **Escolher mascote** para mudar o personagem;
+- abrir **Meus chats** e a **Memória** do mascote;
+- mudar o **Nome do mascote** e escrever a **Personalidade** que quiser;
+- ajustar o **Tamanho do mascote** pelo controle deslizante;
+- decidir se ele deve **ficar por cima das outras janelas** e **iniciar junto com o sistema**.
+
+Quando terminar, clique em **Salvar** e em **Mostrar mascote**. Se quiser fechar o programa de vez, é só usar **Sair do app completamente**.
+
+
+
+## Como conversar
+
+Quando o mascote aparecer na tela, vão aparecer 3 botões bem embaixo dele:
+
+1. **Primeiro botão (quadrado com lápis):** abre o chat pra conversar por texto.
+2. **Segundo botão (ondas de voz):** pra falar por voz.
+3. **Terceiro botão (setas de expandir):** abre o **Chat Mode**.
+
+
+
+### Chat Mode
+
+No **Chat Mode**, a conversa ganha uma tela própria, com cara de diálogo de jogo. Dá pra digitar na barra lá embaixo, usar o botão `+`, mandar áudio ou navegar pelas suas conversas antigas na barra lateral **CONVERSAS** — além de criar uma **+ Nova conversa**, abrir as **Configurações** ou clicar em **Voltar pro desktop**.
+
+
+
+## Licença
+
+Esse projeto usa a **GNU GPL v2.0**.
+
+Na prática, isso significa que você pode usar o app, olhar o código, modificar o que quiser e compartilhar sua versão com outras pessoas — desde que continue distribuindo sob a mesma licença (GPL v2.0) e mantenha os créditos originais. O software é disponibilizado como está, sem garantias.
+
+Você pode ler o texto completo da licença aqui: [GNU General Public License v2.0](https://www.google.com/search?q=https%3A%2F%2Fwww.gnu.org%2Flicenses%2Fold-licenses%2Fgpl-2.0.html).
