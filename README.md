@@ -28,7 +28,7 @@ Assim que você abrir o Raposa IA pela primeira vez, vai passar por um setup rap
 
 Escolha a IA que quer usar (por exemplo, **Google Gemini**) e cole a sua API key. Se ainda não tiver uma, é só clicar em **"Não tenho uma key: criar uma"**. Marque **"Mostrar a key"** se quiser conferir o que colou.
 
-Pode ficar tranquilo quanto à privacidade: a sua chave **fica salva só no seu computador** e não é compartilhada com ninguém.
+Sua API Key é armazenada localmente no seu computador e utilizada para autenticar as solicitações ao provedor de IA selecionado.
 
 Depois, clique em **Confirmar**.
 
